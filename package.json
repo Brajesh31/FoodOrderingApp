@@ -16,7 +16,7 @@
     "dotenv": "^16.4.7",
     "expo": "~52.0.23",
     "expo-status-bar": "~2.0.0",
-    "firebase": "^11.1.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "^13.0.2",
     "install": "^0.13.0",
     "npm": "^11.0.0",
